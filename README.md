@@ -157,3 +157,7 @@ teams, and continue growing as an engineer.
 **Engineering with purpose. Designing with intention.**
 
 </div>
+
+## 🌐 Professional Portfolio
+
+[Explore my portfolio](https://otyson111.github.io/) — Software engineering projects, case studies, technical skills, and résumé.
